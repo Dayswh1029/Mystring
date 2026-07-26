@@ -115,7 +115,7 @@ bool Mystring::operator==(const Mystring other)
 
 Mystring::~Mystring()
 {
-    delete _data;
+    delete [] _data; // 必须使用 [] 
 }
 
 std::ostream& operator<<(std::ostream &out, const Mystring& other)
